@@ -1,0 +1,22 @@
+# Virtual environments & caches
+.venv/
+.venv-wsl/
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+
+# Datasets, zips, and large model weights
+dataset/
+*.zip
+*.tar.gz
+*.npz
+*.pt
+*.pth
+*.onnx
+*.task
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+.vscode/
